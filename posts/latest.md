@@ -1,13 +1,13 @@
-📈 My crypto tracker: week ending Sun 22 Nov
+📈 My crypto tracker: week ending Sun 29 Nov
 
-A red week across the board. JMPT held up best (-4.2%).
+A red week across the board. JMPT held up best (-0.6%).
 
-🔴 JMPT: -4.2% ($0.4466)
-🔴 ETH: -6.2% ($1,722)
-🔴 BTC: -6.3% ($61,172)
+🔴 JMPT: -0.6% ($0.4439)
+🔴 BTC: -2.0% ($59,963)
+🔴 ETH: -3.9% ($1,655)
 
-⚡ Biggest single-day move: ETH -7.8% on Friday.
-📊 Calmest coin over the last 30 days: JMPT (30% annualized volatility).
+⚡ Biggest single-day move: BTC -2.4% on Tuesday.
+📊 Calmest coin over the last 30 days: JMPT (25% annualized volatility).
 
 ✍️ [Add one sentence of your own here. What surprised you this week?]
 
