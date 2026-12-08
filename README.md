@@ -9,13 +9,13 @@ The project compares two of the largest cryptocurrencies with a small-cap token:
 ## Latest stats
 
 <!-- STATS:START -->
-_Snapshot as of **2026-12-07 00:00 UTC**. Updated automatically every day._
+_Snapshot as of **2026-12-08 00:00 UTC**. Updated automatically every day._
 
 | Coin | Price | 1 day | 7 days | 30 days | 1 year | Volatility (30d) | Market cap |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| **BTC** Bitcoin | $46,403 | ▲ +7.8% | ▼ -22.6% | ▼ -38.8% | ▼ -48.0% | 79% | $933.63B |
-| **ETH** Ethereum | $1,431 | ▲ +7.7% | ▼ -13.5% | ▼ -36.0% | ▼ -52.9% | 77% | $175.02B |
-| **JMPT** JumpToken | $0.4017 | ▲ +3.7% | ▼ -9.5% | ▼ -21.3% | ▼ -47.0% | 42% | $5.93M |
+| **BTC** Bitcoin | $47,418 | ▲ +2.2% | ▼ -20.4% | ▼ -37.4% | ▼ -47.5% | 80% | $954.05B |
+| **ETH** Ethereum | $1,443 | ▲ +0.9% | ▼ -13.2% | ▼ -35.5% | ▼ -52.8% | 77% | $176.51B |
+| **JMPT** JumpToken | $0.3976 | ▼ -1.0% | ▼ -10.1% | ▼ -21.9% | ▼ -47.7% | 42% | $5.87M |
 <!-- STATS:END -->
 
 ## Charts
