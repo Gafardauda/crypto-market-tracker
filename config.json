@@ -4,6 +4,7 @@
   "coins": [
     {"id": "bitcoin", "symbol": "BTC", "name": "Bitcoin"},
     {"id": "ethereum", "symbol": "ETH", "name": "Ethereum"},
-    {"id": "jumptoken", "symbol": "JMPT", "name": "JumpToken"}
+    {"id": "jumptoken", "symbol": "JMPT", "name": "JumpToken"},
+    {"id": "solana", "symbol": "SOL", "name": "Solana"}
   ]
 }
