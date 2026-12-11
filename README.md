@@ -9,14 +9,14 @@ The project compares two of the largest cryptocurrencies with a small-cap token:
 ## Latest stats
 
 <!-- STATS:START -->
-_Snapshot as of **2026-12-10 00:00 UTC**. Updated automatically every day._
+_Snapshot as of **2026-12-11 00:00 UTC**. Updated automatically every day._
 
 | Coin | Price | 1 day | 7 days | 30 days | 1 year | Volatility (30d) | Market cap |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| **BTC** Bitcoin | $50,425 | ▲ +6.6% | ▼ -14.4% | ▼ -33.0% | ▼ -45.6% | 84% | $1.01T |
-| **ETH** Ethereum | $1,510 | ▲ +5.7% | ▼ -8.2% | ▼ -29.2% | ▼ -54.5% | 79% | $184.65B |
-| **JMPT** JumpToken | $0.4014 | ▲ +1.1% | ▼ -9.4% | ▼ -20.6% | ▼ -47.1% | 42% | $5.93M |
-| **SOL** Solana | $62.36 | ▲ +4.5% | ▼ -11.5% | ▼ -28.0% | – | 91% | $37.04B |
+| **BTC** Bitcoin | $46,900 | ▼ -7.0% | ▼ -11.3% | ▼ -36.4% | ▼ -49.0% | 87% | $943.76B |
+| **ETH** Ethereum | $1,449 | ▼ -4.1% | ▼ -10.3% | ▼ -29.3% | ▼ -56.4% | 80% | $177.16B |
+| **JMPT** JumpToken | $0.3928 | ▼ -2.2% | ▼ -8.1% | ▼ -21.7% | ▼ -48.1% | 43% | $5.80M |
+| **SOL** Solana | $57.95 | ▼ -7.1% | ▼ -15.8% | ▼ -30.4% | ▼ -57.5% | 93% | $34.42B |
 <!-- STATS:END -->
 
 ## Charts
