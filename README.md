@@ -2,21 +2,22 @@
 
 ![Daily market update](https://github.com/Gafardauda/crypto-market-tracker/actions/workflows/update.yml/badge.svg)
 
-An automated data pipeline that collects daily market data for **Bitcoin (BTC)**, **Ethereum (ETH)** and **JumpToken (JMPT)** from the [CoinGecko API](https://www.coingecko.com/en/api), stores it as a growing CSV dataset, and rebuilds the charts and stats on this page every day with GitHub Actions.
+An automated data pipeline that collects daily market data for **Bitcoin (BTC)**, **Ethereum (ETH)**, **JumpToken (JMPT)**, **Solana (SOL)** and **XRP (XRP)** from the [CoinGecko API](https://www.coingecko.com/en/api), stores it as a growing CSV dataset, and rebuilds the charts and stats on this page every day with GitHub Actions.
 
-The project compares two of the largest cryptocurrencies with a small-cap token: how differently do they perform over time, and is the smaller token really the more volatile one?
+The project compares large-cap cryptocurrencies with a small-cap token: how differently do they perform over time, and is the smaller token really the more volatile one?
 
 ## Latest stats
 
 <!-- STATS:START -->
-_Snapshot as of **2026-12-11 00:00 UTC**. Updated automatically every day._
+_Snapshot as of **2026-12-12 00:00 UTC**. Updated automatically every day._
 
 | Coin | Price | 1 day | 7 days | 30 days | 1 year | Volatility (30d) | Market cap |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| **BTC** Bitcoin | $46,900 | ▼ -7.0% | ▼ -11.3% | ▼ -36.4% | ▼ -49.0% | 87% | $943.76B |
-| **ETH** Ethereum | $1,449 | ▼ -4.1% | ▼ -10.3% | ▼ -29.3% | ▼ -56.4% | 80% | $177.16B |
-| **JMPT** JumpToken | $0.3928 | ▼ -2.2% | ▼ -8.1% | ▼ -21.7% | ▼ -48.1% | 43% | $5.80M |
-| **SOL** Solana | $57.95 | ▼ -7.1% | ▼ -15.8% | ▼ -30.4% | ▼ -57.5% | 93% | $34.42B |
+| **BTC** Bitcoin | $46,947 | ▲ +0.1% | ▲ +3.5% | ▼ -36.5% | ▼ -49.3% | 87% | $944.76B |
+| **ETH** Ethereum | $1,449 | ▲ +0.0% | ▲ +2.6% | ▼ -29.5% | ▼ -55.3% | 80% | $177.21B |
+| **JMPT** JumpToken | $0.3955 | ▲ +0.7% | ▲ +1.5% | ▼ -21.1% | ▼ -47.2% | 43% | $5.84M |
+| **SOL** Solana | $57.29 | ▼ -1.1% | ▼ -0.4% | ▼ -31.2% | ▼ -58.0% | 93% | $34.04B |
+| **XRP** XRP | $0.7746 | ▼ -0.8% | ▲ +5.5% | ▼ -26.4% | – | 81% | $49.38B |
 <!-- STATS:END -->
 
 ## Charts
