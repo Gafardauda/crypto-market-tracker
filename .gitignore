@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .env
+
+# Regenerable skill build artifacts (the .zip is rebuilt from agensi-skill/)
+agensi-skill/dist/
