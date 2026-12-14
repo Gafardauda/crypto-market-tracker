@@ -1,13 +1,15 @@
-📈 My crypto tracker: week ending Sun 06 Dec
+📈 My crypto tracker: week ending Sun 13 Dec
 
-A red week across the board. JMPT held up best (-9.5%).
+A mixed week: ETH led (+2.6%) while SOL lagged (-6.1%).
 
-🔴 JMPT: -9.5% ($0.4017)
-🔴 ETH: -13.5% ($1,431)
-🔴 BTC: -22.6% ($46,403)
+🟢 ETH: +2.6% ($1,469)
+🟢 BTC: +2.5% ($47,577)
+🟢 XRP: +2.1% ($0.7855)
+🔴 JMPT: -1.6% ($0.3951)
+🔴 SOL: -6.1% ($57.43)
 
-⚡ Biggest single-day move: BTC -14.2% on Friday.
-📊 Calmest coin over the last 30 days: JMPT (42% annualized volatility).
+⚡ Biggest single-day move: SOL -7.1% on Thursday.
+📊 Calmest coin over the last 30 days: JMPT (43% annualized volatility).
 
 ✍️ [Add one sentence of your own here. What surprised you this week?]
 
