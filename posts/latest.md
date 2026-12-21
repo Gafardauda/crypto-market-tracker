@@ -1,15 +1,15 @@
-📈 My crypto tracker: week ending Sun 13 Dec
+📈 My crypto tracker: week ending Sun 20 Dec
 
-A mixed week: ETH led (+2.6%) while SOL lagged (-6.1%).
+A mixed week: ETH led (+4.9%) while BTC lagged (-2.4%).
 
-🟢 ETH: +2.6% ($1,469)
-🟢 BTC: +2.5% ($47,577)
-🟢 XRP: +2.1% ($0.7855)
-🔴 JMPT: -1.6% ($0.3951)
-🔴 SOL: -6.1% ($57.43)
+🟢 ETH: +4.9% ($1,541)
+🟢 SOL: +3.5% ($59.47)
+🔴 JMPT: -0.2% ($0.3942)
+🔴 XRP: -0.9% ($0.7781)
+🔴 BTC: -2.4% ($46,416)
 
-⚡ Biggest single-day move: SOL -7.1% on Thursday.
-📊 Calmest coin over the last 30 days: JMPT (43% annualized volatility).
+⚡ Biggest single-day move: ETH -5.8% on Monday.
+📊 Calmest coin over the last 30 days: JMPT (40% annualized volatility).
 
 ✍️ [Add one sentence of your own here. What surprised you this week?]
 
