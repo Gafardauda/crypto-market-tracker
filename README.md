@@ -9,15 +9,15 @@ The project compares large-cap cryptocurrencies with a small-cap token: how diff
 ## Latest stats
 
 <!-- STATS:START -->
-_Snapshot as of **2026-12-31 00:00 UTC**. Updated automatically every day._
+_Snapshot as of **2027-01-01 00:00 UTC**. Updated automatically every day._
 
 | Coin | Price | 1 day | 7 days | 30 days | 1 year | Volatility (30d) | Market cap |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| **BTC** Bitcoin | $49,962 | ▲ +4.0% | ▲ +6.3% | ▼ -16.1% | ▼ -43.5% | 92% | $1.01T |
-| **ETH** Ethereum | $1,596 | ▲ +3.8% | ▲ +4.7% | ▼ -4.1% | ▼ -46.2% | 79% | $195.22B |
-| **JMPT** JumpToken | $0.3973 | ▲ +0.5% | ▲ +0.6% | ▼ -10.2% | ▼ -43.9% | 41% | $5.86M |
-| **SOL** Solana | $60.37 | ▲ +1.8% | ▲ +2.1% | ▼ -16.7% | ▼ -51.6% | 85% | $36.03B |
-| **XRP** XRP | $0.7568 | ▲ +0.9% | ▼ -2.3% | ▼ -19.7% | ▼ -59.6% | 75% | $48.24B |
+| **BTC** Bitcoin | $49,331 | ▼ -1.3% | ▲ +0.3% | ▼ -17.3% | ▼ -43.7% | 92% | $992.75B |
+| **ETH** Ethereum | $1,598 | ▲ +0.1% | ▲ +2.4% | ▼ -3.9% | ▼ -46.2% | 79% | $195.49B |
+| **JMPT** JumpToken | $0.3965 | ▼ -0.2% | ▼ -0.5% | ▼ -11.0% | ▼ -43.8% | 40% | $5.85M |
+| **SOL** Solana | $59.75 | ▼ -1.0% | ▼ -2.4% | ▼ -17.5% | ▼ -52.0% | 85% | $35.67B |
+| **XRP** XRP | $0.7392 | ▼ -2.3% | ▼ -8.8% | ▼ -21.9% | ▼ -59.8% | 76% | $47.12B |
 <!-- STATS:END -->
 
 ## Charts
